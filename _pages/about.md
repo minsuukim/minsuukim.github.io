@@ -4,7 +4,7 @@ title: About
 permalink: /
 
 profile:
-  image: profile_minsu.jpg
+  image: homepage_figure.jpg
   links:
     - label: Google Scholar
       icon: ai ai-google-scholar

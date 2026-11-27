@@ -61,7 +61,11 @@
     background: var(--global-bg-color);
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
 
-    figure { margin: 0; }
+    figure {
+      margin: 0;
+      overflow: hidden;
+      border-radius: 2px;
+    }
     img {
       display: block;
       width: 100%;
@@ -70,6 +74,8 @@
       object-fit: cover;
       object-position: center 70%;
       border-radius: 2px;
+      transform: scale(2.2);
+      transform-origin: 53% 70%;
     }
   }
 

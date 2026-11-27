@@ -11,7 +11,7 @@ layout: default
       <div class="academic-portrait">
         {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
         {% assign profile_image_alt = site.first_name | append: ' ' | append: site.last_name %}
-        {% include figure.liquid loading="eager" path=profile_image_path class="academic-portrait-image" sizes="(max-width: 575px) 96px, 180px" alt=profile_image_alt cache_bust=true %}
+        {% include figure.liquid loading="eager" path=profile_image_path class="academic-portrait-image" sizes="(max-width: 575px) 212px, 396px" alt=profile_image_alt cache_bust=true %}
       </div>
     {% endif %}
 
